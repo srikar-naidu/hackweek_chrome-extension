@@ -1,0 +1,24 @@
+# Folder/OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/Workspace files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Logs and databases
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# AI Assistant scratchpads
+.agents/
+.gemini/

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Replacer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <header class="header">
+      <div class="logo-container">
+        <img class="logo" src="assets/icon-48.png" alt="Cat Replacer Logo">
+        <div class="logo-glow"></div>
+      </div>
+      <div class="title-container">
+        <h1>Cat Replacer</h1>
+        <p class="tagline">Making the web feline-friendly</p>
+      </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <main class="content">
+      <!-- Toggle Card -->
+      <div class="control-panel">
+        <span class="control-label">Purr-ify Mode</span>
+        <label class="switch">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- Stats Card -->
+      <div class="stats-card">
+        <span class="stats-label">Total Cats Spawned</span>
+        <h2 id="totalCount">0</h2>
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <!-- Trigger Action -->
+      <button id="triggerBtn" class="action-btn">Purr-ify This Page</button>
+    </main>
+
+    <footer class="footer">
+      <p>Powered by <a href="https://thecatapi.com" target="_blank">The Cat API</a> 🐾</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
